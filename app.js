@@ -1,7 +1,15 @@
 // Edita este arreglo cada vez que agregues o quites archivos en la carpeta "archivos/"
     const ARCHIVOS = [
       {
-        nombre: "Actividad Excel 5 - Formato Condicional",
+        nombre: "PDF Version - Actividad Excel 5 - Formato Condicional",
+        imagen: "Archivos/book.gif",
+        ruta: "Archivos/ActividadMISIONMARTESESION1.pdf",
+        tipo: "PDF",
+        fecha: "2026-12-14",
+        descripcion: "Documento PDF que explica el desarrollo de la actividad #5 En su primera sesión de trabajo, utilizando el software Microsoft Excel."
+      },
+      {
+        nombre: "PNG Version - Actividad Excel 5 - Formato Condicional",
         imagen: "Archivos/excel-file.png",
         ruta: "Archivos/Actividad5infografiasesion1.png",
         tipo: "PNG",
