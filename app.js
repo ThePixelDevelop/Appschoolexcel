@@ -9,12 +9,20 @@
         descripcion: "Documento PDF que explica el desarrollo de la actividad #5 En su primera sesión de trabajo, utilizando el software Microsoft Excel."
       },
       {
-        nombre: "PNG Version - Actividad Excel 5 - Formato Condicional",
+        nombre: "PNG Version - Actividad Excel 5 - Formato Condicional SESION 1",
         imagen: "Archivos/excel-file.png",
         ruta: "Archivos/Actividad5infografiasesion1.png",
         tipo: "PNG",
         fecha: "2026-12-14",
         descripcion: "Infografía que explica el desarrollo de la actividad #5 En su primera sesión de trabajo, utilizando el software Microsoft Excel."
+      },
+      {
+        nombre: "PDF Version - Actividad Excel 5 - Formato Condicional SESION 2",
+        imagen: "Archivos/excel-file.png",
+        ruta: "Archivos/ActividadMISIONMARTESESION2.pdf",
+        tipo: "PDF",
+        fecha: "2026-12-15",
+        descripcion: "Infografía que explica el desarrollo de la actividad #5 En su segunda sesión de trabajo, utilizando el software Microsoft Excel."
       }
       //{
         //nombre: "Ejercicios de práctica - Semana 1",
