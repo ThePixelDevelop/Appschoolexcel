@@ -18,7 +18,7 @@
       },
       {
         nombre: "PDF Version - Actividad Excel 5 - Formato Condicional SESION 2",
-        imagen: "Archivos/excel-file.png",
+        imagen: "Archivos/book.gif",
         ruta: "Archivos/ActividadMISIONMARTESESION2.pdf",
         tipo: "PDF",
         fecha: "2026-12-15",
